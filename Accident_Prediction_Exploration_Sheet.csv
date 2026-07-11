@@ -1,0 +1,25 @@
+Sr No,Attribute,Type,Distinct,Unique %,Min Value,Max Value,SD,Mean,Count,Description
+1,State_Name,Nominal,32,1.07,-,-,-,-,3000,State Name
+2,City_Name,Nominal,28,0.93,-,-,-,-,3000,City Name
+3,Year,Nominal,6,0.2,-,-,-,-,3000,Year
+4,Month,Nominal,12,0.4,-,-,-,-,3000,Month
+5,Day_of_Week,Nominal,7,0.23,-,-,-,-,3000,Day of Week
+6,Time_of_Day,Nominal,1263,42.1,-,-,-,-,3000,Time of Day
+7,Accident_Severity,Nominal,3,0.1,-,-,-,-,3000,Accident Severity
+8,Number_of_Vehicles_Involved,Nominal,5,0.17,-,-,-,-,3000,Number of Vehicles Involved
+9,Vehicle_Type_Involved,Nominal,7,0.23,-,-,-,-,3000,Vehicle Type Involved
+10,Number_of_Casualties,Nominal,11,0.37,-,-,-,-,3000,Number of Casualties
+11,Number_of_Fatalities,Nominal,6,0.2,-,-,-,-,3000,Number of Fatalities
+12,Weather_Conditions,Nominal,5,0.17,-,-,-,-,3000,Weather Conditions
+13,Road_Type,Nominal,4,0.13,-,-,-,-,3000,Road Type
+14,Road_Condition,Nominal,4,0.13,-,-,-,-,3000,Road Condition
+15,Lighting_Conditions,Nominal,4,0.13,-,-,-,-,3000,Lighting Conditions
+16,Traffic_Control_Presence,Nominal,4,0.13,-,-,-,-,3000,Traffic Control Presence
+17,Speed_Limit_km_h,Nominal,91,3.03,-,-,-,-,3000,Speed Limit km h
+18,Driver_Age,Nominal,53,1.77,-,-,-,-,3000,Driver Age
+19,Driver_Gender,Nominal,2,0.07,-,-,-,-,3000,Driver Gender
+20,Driver_License_Status,Nominal,3,0.1,-,-,-,-,3000,Driver License Status
+21,Alcohol_Involvement,Nominal,2,0.07,-,-,-,-,3000,Alcohol Involvement
+22,Accident_Location_Details,Nominal,4,0.13,-,-,-,-,3000,Accident Location Details
+23,Driver_Age_Group,Nominal,5,0.17,-,-,-,-,3000,Driver Age Group
+24,Speed_Category,Nominal,3,0.1,-,-,-,-,3000,Speed Category
