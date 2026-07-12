@@ -90,13 +90,13 @@ The dashboard enables users to explore accident patterns through KPIs, charts, s
 
 ### 📊 Executive Dashboard
 
-<img width="1108" height="625" alt="Executive Dashboard" src="https://github.com/user-attachments/assets/dad91412-368b-40d9-9478-1f7d3c1f2a82" />
-
+<img width="905" height="532" alt="Root Cause Dashboard" src="https://github.com/user-attachments/assets/89ac3a1a-00a8-4910-9a7b-51cb1450aa5e" />
 ---
 
 ### 🔍 Root Cause Analysis
 
-<img width="905" height="532" alt="Root Cause Dashboard" src="https://github.com/user-attachments/assets/89ac3a1a-00a8-4910-9a7b-51cb1450aa5e" />
+
+<img width="1108" height="625" alt="Executive Dashboard" src="https://github.com/user-attachments/assets/dad91412-368b-40d9-9478-1f7d3c1f2a82" />
 
 ---
 
